@@ -1,0 +1,152 @@
+/* RESET & BIẾN */
+:root {
+  --bg-color: #f8f5f0; /* Màu kem nhạt sang trọng */
+  --text-main: #1a1a1a;
+  --text-muted: #666;
+  --accent: #bfa37e; /* Màu vàng đồng nhẹ */
+  --card-bg: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Playfair Display", serif, "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* HEADER - Sử dụng Flexbox để đẩy Logo và Nav về 2 phía */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: #111;
+  color: white;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  position: relative;
+}
+
+/* BÀI VIẾT NỔI BẬT */
+.featured-card {
+  background: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.featured-image {
+  width: 100%;
+  height: 400px;
+}
+
+.featured-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-content {
+  padding: 40px;
+}
+
+.featured-content h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+.featured-content p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.read-more {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* DANH SÁCH BÀI VIẾT KHÁC */
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post-item {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.post-item:hover {
+  transform: translateX(10px);
+  border-left: 4px solid var(--accent);
+}
+
+.post-item h4 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.post-item p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  color: #666;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+  font-size: 0.8rem;
+}

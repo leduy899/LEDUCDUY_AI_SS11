@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #f4f4f4;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.container figcaption {
+  font-weight: bold;
+  text-align: center;
+}
+.container img {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+}
